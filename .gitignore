@@ -1,0 +1,26 @@
+# Eclipse project files
+.classpath
+.project
+.settings/
+
+# Build output
+bin/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE-specific folders (optional, if using other tools)
+.idea/
+.vscode/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Java compiled classes
+*.class
+
+# Git metadata (never ignore this unless you're nesting repos)
+!.gitignore
