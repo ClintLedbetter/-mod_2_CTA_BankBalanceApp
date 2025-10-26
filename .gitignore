@@ -5,27 +5,29 @@
 
 # Build output
 bin/
+target/
+
+# IDE-specific folders
+.idea/
+.vscode/
 
 # OS-specific files
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# IDE-specific folders (optional, if using other tools)
-.idea/
-.vscode/
-
-# Logs and temp files
-*.log
-*.tmp
-
 # Java compiled classes
 *.class
 
-# Git metadata (never ignore this unless you're nesting repos)
-!.gitignore
-
-# Eclipse compare/merge artifacts
+# Temp and merge artifacts
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
 *_compare.java
 *.java._compare
 *.java~*
+
+# Git metadata
+*.orig
