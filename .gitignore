@@ -24,3 +24,8 @@ desktop.ini
 
 # Git metadata (never ignore this unless you're nesting repos)
 !.gitignore
+
+# Eclipse compare/merge artifacts
+*_compare.java
+*.java._compare
+*.java~*
